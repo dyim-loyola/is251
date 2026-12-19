@@ -20,7 +20,7 @@ Use your own spending records to discover patterns in your financial habits, for
 
 - Collect at least **100 genuine purchases** over **at least three consecutive months**, including at least **two months of the semester**. If you have fewer than 100 purchases, extend your collection period backward into earlier months until you have enough.
 - You can combine purchases from credit or debit cards, bank statements, payment apps (e.g., Venmo), and cash receipts or spending logs. Count each purchase only once, regardless of payment method. Exclude income, transfers, refunds, reimbursements, and credit-card payments that duplicate recorded purchases.
-- Use actual merchant names unless they reveal sensitive personal information. Organize transactions into at least **five categories**.
+- Use actual merchant names unless they reveal sensitive personal information. Organize transactions into at least **five My Spending Categories** that make sense for your personal analysis. You can use or change the original categories assigned by your bank or payment provider.
 - Keep a sanitized **Raw Transactions** worksheet and a separate cleaned **Transactions** table. Include dates, merchant, amount, record ID, and category (cleaned data). Record exclusions and reconcile original, excluded, and eligible record counts. Explain two or three preparation decisions, including one challenging categorization.
 - Include a short data source declaration (source, collection method, and dates) and one small, redacted source sample per month.
 
@@ -34,7 +34,7 @@ Use your own spending records to discover patterns in your financial habits, for
 
 - Research **at least three cash rewards cards**, cite issuer terms and the date checked, and compare each card individually plus at least one combination of two or more cards.
 - Forecast **12 months** of spending using your historical monthly averages, explain adjustments, and use the same forecast in every scenario.
-- Use exact-match **VLOOKUP** to retrieve reward rates and working formulas to calculate rewards, including caps and fees. Count each dollar once per scenario; count each annual fee once per strategy.
+- Match your purchases to each issuer’s **Card Reward Categories**, which may differ from your own spending categories. Use exact-match **VLOOKUP** to retrieve reward rates and working formulas to calculate rewards, including caps and fees. Count each dollar once per scenario; count each annual fee once per strategy.
 - Show cards used, total spending, gross rewards, annual fees, net savings, and extra savings over the best single card. Check one reward calculation by hand. Assume balances are paid in full and exclude one-time sign-up bonuses.
 
 ### 4. Reflect on your discoveries
@@ -143,7 +143,7 @@ Keep the data, calculations, and visuals in one workbook. Follow this walkthroug
 2. **Build the monthly/category PivotTable.** Select the Transactions table, then Insert → PivotTable → New Worksheet. Drag Category into Rows, Month into Columns, and Amount into Values. In Value Field Settings select **Sum**, not Count; format as currency and confirm grand totals. For a cross-check, use `=SUMIFS(Transactions[Amount],Transactions[Category],A2,Transactions[Month],B1)` where A2 contains a category and B1 a month.
 3. **Build the merchant ranking.** Create a second PivotTable with Merchant in Rows and Amount twice in Values (Sum and Count). Sort by Sum of Amount, largest to smallest; use Value Filters → Top 10 and change 10 to 5. Insert a bar PivotChart or present the ranking as a table. Refresh both PivotTables after changing Transactions.
 4. **Forecast spending.** Calculate average monthly spending by category (divide each historical category total by the number of months, including months with zero category spending). Multiply by 12 for the annual estimate; document any planned adjustment. Use the same forecast for every scenario.
-5. **Match rates and calculate rewards.** Name the card-rate table `CardRates` and put Key in its first column and Reward Rate in its second column. Build a unique card/category/tier key for each eligible rate. In the Reward Estimates table, retrieve the rate using `=VLOOKUP([@[Card/Rate Key]],CardRates[[Key]:[Reward Rate]],2,FALSE)`. Do not treat #N/A as zero; correct unmatched keys. For each allocation, calculate `=[@[Projected Spend]]*[@[Reward Rate]]` after applying the caps and tiers described above.
+5. **Match rates and calculate rewards.** Name the card-rate table `CardRates` and put Key in its first column and Reward Rate in its second column. Build a unique card/reward-category/tier key for each eligible rate, using the issuer’s category rather than your own spending category. In the Reward Estimates table, retrieve the rate using `=VLOOKUP([@[Card/Rate Key]],CardRates[[Key]:[Reward Rate]],2,FALSE)`. Do not treat #N/A as zero; correct unmatched keys. For each allocation, calculate `=[@[Projected Spend]]*[@[Reward Rate]]` after applying the caps and tiers described above.
 6. **Summarize scenarios.** Name the reward estimates table `RewardEstimates`. For each Scenario row, calculate spending using `=SUMIFS(RewardEstimates[Projected Spend],RewardEstimates[Scenario],[@Scenario])` and gross rewards with `=SUMIFS(RewardEstimates[Estimated Rewards],RewardEstimates[Scenario],[@Scenario])`. Enter each strategy's annual fees once and use `=[@[Gross Rewards]]-[@[Annual Fees]]` for net savings. Use MAX on the net savings of only the single-card scenarios (for example, `=MAX(E2:E4)` if those three rows are the single-card results). Reference that fixed benchmark in every row, then subtract it from each row's Net Savings to calculate Extra Savings.
 7. **Create visuals.** Select the relevant summary data, then Insert → recommended charts or the specific pie, bar, or line chart. Include titles, axes and relevant units. Explain why at least two distinct chart types are appropriate and verify chart totals against source tables.
 
@@ -156,13 +156,15 @@ Retain working formulas, PivotTables, charts, and summary tables in your workboo
 
 ### Research cards and forecast spending
 
-Research at least three cards. In **Card Rates**, record the card name, spending category, rate tier, reward rate, caps/reset periods, annual fee, issuer source URL, and date checked. Use one row per card/category/rate tier and a unique key such as `Card A | Groceries | Standard`. Verify terms on the issuer's website.
+**My Spending Categories vs. Card Reward Categories:** For example, you may separate Coffee and Dining Out for your own analysis, while a particular card might treat both as Restaurants. Use your own categories in the Transactions table and PivotTables; use each issuer’s actual reward categories and eligibility rules for the reward calculations. If a spending category includes purchases eligible for different reward rates, split the projected amount accordingly.
+
+Research at least three cards. In **Card Rates**, record the card name, card reward category, rate tier, reward rate, caps/reset periods, annual fee, issuer source URL, and date checked. Use one row per card/category/rate tier and a unique key such as `Card A | Groceries | Standard`. Verify terms on the issuer's website.
 
 Estimate spending for the next **12 months** from your average monthly spending × 12. Adjust for planned changes and explain your assumptions. Use the **same spending forecast** in every scenario, and label historical results separately from projections.
 
 ### Compare single-card and combination strategies
 
-Create **Reward Estimates** with a row for each portion of forecast spending assigned to a card within a scenario. Include Scenario, Month, Category, Card/Rate Key, Projected Spend, Reward Rate, and Estimated Rewards.
+Create **Reward Estimates** with a row for each portion of forecast spending assigned to a card within a scenario. Include Scenario, Month, My Spending Category, Card Reward Category, Card/Rate Key, Projected Spend, Reward Rate, and Estimated Rewards.
 
 For each single-card scenario, assign the forecast spending to that card at its applicable rates. For at least one combination, allocate spending among two or more cards and explain which card you would use for each category.
 
