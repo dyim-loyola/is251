@@ -84,35 +84,31 @@ Name your files clearly, preserve working formulas, and confirm that no sensitiv
 
 ## 💻 Tutorials and Examples
 
-Open the guides as you work. They provide step-by-step instructions without adding separate deliverables.
+Open a guide for quick help.
 
 <details class="assignment-guide" markdown="1">
 <summary>Data preparation and reconciliation example</summary>
 
-Reconcile the number of original sanitized records, excluded records, and eligible purchases (original − excluded = eligible). Keep an identifiable but non-sensitive reference ID linking each cleaned purchase to its raw record. Show two or three examples of exclusions, standardized merchants, or categorization decisions; explain at least one case where the category was not obvious.
+Keep the same record ID in Raw Transactions and Transactions. Mark included/excluded records and reconcile the counts.
 
-**Illustration (fictional data):**
+| Record ID | Merchant | Amount | Decision |
+| --- | --- | ---: | --- |
+| T01 | Grocery Store A | $42.50 | Include — Groceries |
+| T02 | Card payment | $200.00 | Exclude — duplicate payment |
+| T03 | Coffee Shop B | $5.75 | Include — Dining |
 
-| Raw record ID | Merchant | Amount | Original type | Decision |
-| --- | --- | ---: | --- | --- |
-| T01 | Grocery Store A | $42.50 | Purchase | Include — Groceries |
-| T02 | Card payment | $200.00 | Payment | Exclude — duplicate payment |
-| T03 | Coffee Shop B | $5.75 | Purchase | Include — Dining |
-
-Three original records − one excluded record = two eligible purchases ($48.25). The remaining two purchase rows belong in the cleaned Transactions table. Your own analysis must contain at least 100 eligible purchases.
-
-Your sanitized raw table should not contain sensitive information or purchases you have chosen to omit for privacy.
+**Fictional example:** 3 original records − 1 excluded = 2 eligible purchases ($48.25).
 
 </details>
 
 <details class="assignment-guide" markdown="1">
-<summary>Choosing the right charts and ranking merchants</summary>
+<summary>Choosing charts and ranking merchants</summary>
 
-- **Pie chart — composition:** Show how categories contribute to total spending (parts of one whole). Use a small number of mutually exclusive categories.
-- **Bar chart — comparison:** Rank merchants or compare spending categories or projected net savings. Sort ranking bars from largest to smallest.
-- **Line chart — change over time:** Show weekly or monthly spending trends with time in chronological order.
+- **Pie:** show category shares of total spending.
+- **Bar:** compare merchants or categories; sort rankings largest to smallest.
+- **Line:** show weekly or monthly trends in time order.
 
-The following examples use fictional data; create your own visuals with your real spending data.
+Fictional examples:
 
 ![Pie chart of fictional spending category shares]({{ site.baseurl }}/assets/spending-examples/category-pie.svg)
 
@@ -120,9 +116,7 @@ The following examples use fictional data; create your own visuals with your rea
 
 ![Line chart of fictional weekly spending totals]({{ site.baseurl }}/assets/spending-examples/weekly-line.svg)
 
-#### Top 5 Merchants example
-
-| Merchant | Total spending | Purchase count |
+| Top 5 Merchants | Spending | Purchases |
 | --- | ---: | ---: |
 | Amazon | $245 | 8 |
 | Target | $182 | 5 |
@@ -130,85 +124,64 @@ The following examples use fictional data; create your own visuals with your rea
 | Chipotle | $124 | 9 |
 | Starbucks | $87 | 12 |
 
-These sample values are fictional. Amazon ranks first by total spending, but Starbucks has the most transactions among the five. Explain what your own rankings reveal about frequency and purchase size. A sorted table or bar chart can present this required merchant analysis.
+Amazon ranks first by spending; Starbucks ranks first by frequency.
 
 </details>
 
 <details class="assignment-guide" markdown="1">
-<summary>Excel tutorial — PivotTables, VLOOKUP, SUMIFS and charts</summary>
+<summary>Excel quick reference — PivotTables, VLOOKUP and formulas</summary>
 
-Keep the data, calculations, and visuals in one workbook. Follow this walkthrough; use Excel table names and column headers consistently, adapting the formulas to your actual workbook.
+**Prepare and summarize**
 
-1. **Prepare Transactions.** Retain the sanitized Raw Transactions table and your inclusion/exclusion decisions. Create the cleaned Transactions table separately. Enter the clean purchase data and select Insert → Table (or Ctrl+T). Name it `Transactions`. Add Month with `=TEXT([@Date],"yyyy-mm")`. Standardize Merchant and Category. Check total purchases using `=SUM(Transactions[Amount])` and transaction count using `=COUNT(Transactions[Amount])`.
-2. **Build the monthly/category PivotTable.** Select the Transactions table, then Insert → PivotTable → New Worksheet. Drag Category into Rows, Month into Columns, and Amount into Values. In Value Field Settings select **Sum**, not Count; format as currency and confirm grand totals. For a cross-check, use `=SUMIFS(Transactions[Amount],Transactions[Category],A2,Transactions[Month],B1)` where A2 contains a category and B1 a month.
-3. **Build the merchant ranking.** Create a second PivotTable with Merchant in Rows and Amount twice in Values (Sum and Count). Sort by Sum of Amount, largest to smallest; use Value Filters → Top 10 and change 10 to 5. Insert a bar PivotChart or present the ranking as a table. Refresh both PivotTables after changing Transactions.
-4. **Forecast spending.** Calculate average monthly spending by category (divide each historical category total by the number of months, including months with zero category spending). Multiply by 12 for the annual estimate; document any planned adjustment. Use the same forecast for every scenario.
-5. **Match rates and calculate rewards.** Name the card-rate table `CardRates` and put Key in its first column and Reward Rate in its second column. Build a unique card/reward-category/tier key for each eligible rate, using the issuer’s category rather than your own spending category. In the Reward Estimates table, retrieve the rate using `=VLOOKUP([@[Card/Rate Key]],CardRates[[Key]:[Reward Rate]],2,FALSE)`. Do not treat #N/A as zero; correct unmatched keys. For each allocation, calculate `=[@[Projected Spend]]*[@[Reward Rate]]` after applying the caps and tiers described above.
-6. **Summarize scenarios.** Name the reward estimates table `RewardEstimates`. For each Scenario row, calculate spending using `=SUMIFS(RewardEstimates[Projected Spend],RewardEstimates[Scenario],[@Scenario])` and gross rewards with `=SUMIFS(RewardEstimates[Estimated Rewards],RewardEstimates[Scenario],[@Scenario])`. Enter each strategy's annual fees once and use `=[@[Gross Rewards]]-[@[Annual Fees]]` for net savings. Use MAX on the net savings of only the single-card scenarios (for example, `=MAX(E2:E4)` if those three rows are the single-card results). Reference that fixed benchmark in every row, then subtract it from each row's Net Savings to calculate Extra Savings.
-7. **Create visuals.** Select the relevant summary data, then Insert → recommended charts or the specific pie, bar, or line chart. Include titles, axes and relevant units. Explain why at least two distinct chart types are appropriate and verify chart totals against source tables.
+1. Select cleaned purchases → Insert → Table. Name it `Transactions`. Use Category for your spending category and add Month with `=TEXT([@Date],"yyyy-mm")`.
+2. Insert → PivotTable. Set **Rows: Category; Columns: Month; Values: Sum of Amount**. Format as currency; double-click a subtotal to see its records.
+3. Create another PivotTable: **Rows: Merchant; Values: Sum and Count of Amount**. Sort by spending, largest first; Value Filters → Top 10 → change to 5.
+4. Select summary data → Insert → a suitable chart. Refresh PivotTables when data changes.
 
-Retain working formulas, PivotTables, charts, and summary tables in your workbook.
+**Formula reference** (adjust table/range names to match your workbook):
 
-</details>
-
-<details class="assignment-guide" markdown="1">
-<summary>Credit card comparison — forecast, allocation, rates and fees</summary>
-
-### Research cards and forecast spending
-
-**My Spending Categories vs. Card Reward Categories:** For example, you may separate Coffee and Dining Out for your own analysis, while a particular card might treat both as Restaurants. Use your own categories in the Transactions table and PivotTables; use each issuer’s actual reward categories and eligibility rules for the reward calculations. If a spending category includes purchases eligible for different reward rates, split the projected amount accordingly.
-
-Research at least three cards. In **Card Rates**, record the card name, card reward category, rate tier, reward rate, caps/reset periods, annual fee, issuer source URL, and date checked. Use one row per card/category/rate tier and a unique key such as `Card A | Groceries | Standard`. Verify terms on the issuer's website.
-
-Estimate spending for the next **12 months** from your average monthly spending × 12. Adjust for planned changes and explain your assumptions. Use the **same spending forecast** in every scenario, and label historical results separately from projections.
-
-### Compare single-card and combination strategies
-
-Create **Reward Estimates** with a row for each portion of forecast spending assigned to a card within a scenario. Include Scenario, Month, My Spending Category, Card Reward Category, Card/Rate Key, Projected Spend, Reward Rate, and Estimated Rewards.
-
-For each single-card scenario, assign the forecast spending to that card at its applicable rates. For at least one combination, allocate spending among two or more cards and explain which card you would use for each category.
-
-**Count every dollar exactly once within each scenario.** If you split a category across cards, its allocated amounts must add up to that category's forecast. Alternative scenarios reuse the same forecast for comparison; their totals must never be added together.
-
-Apply reward limits before calculating totals. Split rows where different rates apply, including spending above a cap. Track shared caps across all affected categories and the correct monthly, quarterly, or annual reset period. Use 0% for ineligible spending so total forecast spending stays consistent across scenarios.
-
-### Calculate total savings
-
-Create **Scenarios**, with one row per strategy, including Cards Used and the following calculations:
-
-| Measure | Shared calculation |
+| Task | Example formula |
 | --- | --- |
-| Estimated Rewards per allocation | Projected Spend × applicable Reward Rate |
-| Total Spending | Sum of allocated spending within that scenario |
-| Gross Rewards | Sum of Estimated Rewards within that scenario |
-| Annual Fees | Total annual fees for the cards in that strategy; count each card's fee once |
-| Net Savings | Gross Rewards − Annual Fees |
-| Best Single-Card Savings | Highest Net Savings among the single-card scenarios |
-| Extra Savings | Scenario Net Savings − Best Single-Card Savings |
+| Check spending total | `=SUM(Transactions[Amount])` |
+| Forecast annual category spending | Category total ÷ months covered × 12 (include zero-spending months) |
+| Fetch rate | `=VLOOKUP([@[Card/Rate Key]],CardRates[[Key]:[Reward Rate]],2,FALSE)` |
+| Calculate allocation rewards | `=[@[Projected Spend]]*[@[Reward Rate]]` |
+| Total rewards per scenario | `=SUMIFS(RewardEstimates[Estimated Rewards],RewardEstimates[Scenario],[@Scenario])` |
+| Net savings | `=[@[Gross Rewards]]-[@[Annual Fees]]` |
+| Best single-card savings | `=MAX(E2:E4)` (if E2:E4 are single-card net savings) |
+| Extra savings | Net savings − best single-card savings |
 
-**Net Savings** means projected cash rewards minus annual card fees, compared with the same spending without rewards or card fees. Assume balances are paid in full and exclude one-time sign-up bonuses from this recurring comparison. State these assumptions. Negative net savings means fees exceed rewards; negative extra savings means a strategy performs worse than the best single card.
-
-**Verification:** Confirm that all scenarios use the same total spending, allocations do not overlap within a combination, and rates, fees and caps apply correctly.
-
-### Worked example
-
-These are **fictional cards**, not actual offers. Suppose annual spending is $12,000 on groceries, $6,000 on dining, and $18,000 on other purchases. Card A earns 2% everywhere with no fee; Card B earns 3% on groceries and 1% elsewhere with a $60 annual fee; Card C earns 4% on dining and 1% elsewhere with no fee. Assume all purchases qualify and there are no caps. This simplified example uses three categories; your own project needs at least five.
-
-| Strategy | Allocation | Gross rewards | Annual fees | Net savings | Extra vs. best single card |
-| --- | --- | ---: | ---: | ---: | ---: |
-| Card A only | All spending on A | $720 | $0 | $720 | $0 |
-| Card B only | All spending on B | $600 | $60 | $540 | −$180 |
-| Card C only | All spending on C | $540 | $0 | $540 | −$180 |
-| Cards A + B + C | Groceries on B; dining on C; other purchases on A | $960 | $60 | $900 | $180 |
-
-Each scenario uses **$36,000** in spending. The combination yields **$900 in annual net savings**, or **$180 more** than the best single card. Your Excel workbook should produce these same results from the same inputs.
+Put Key and Reward Rate in the first two columns of the `CardRates` table. Use `Card A | Restaurants | Standard` as an example key; match the issuer's reward category. Correct unmatched keys (#N/A). Use SUMIFS on Projected Spend to check every scenario uses the same forecast.
 
 </details>
 
 <details class="assignment-guide" markdown="1">
-<summary>Video recording layouts and suggested timing</summary>
+<summary>Credit card comparison — forecast, categories and rewards</summary>
 
-**Choose one recording layout:** introduce yourself on camera before switching to your screen, keep a camera picture-in-picture during your demonstration, or appear on camera at both the beginning and conclusion.
+- **My Spending Categories** are for your analysis; **Card Reward Categories** are defined by each issuer. Your Coffee and Dining Out categories might both map to a card's Restaurants category. Split projected spending if different rates apply.
+- **Card Rates:** record card, reward category, rate tier, rate, caps/reset periods, annual fee, source URL and date checked.
+- **Reward Estimates:** record scenario, month, personal category, reward category, card/rate key, projected spending, rate, and estimated rewards.
+- **Scenarios:** compare three individual cards and at least one combination. Count every forecast dollar once per scenario. Apply caps before totals (split spending above the cap; use 0% for ineligible spending), count each annual fee once, and calculate extra savings against the best single card.
+
+### Fictional worked example
+
+Annual spending: $12,000 groceries, $6,000 dining, $18,000 other ($36,000 total). Card A: 2% all purchases; Card B: 3% groceries, 1% otherwise, $60 fee; Card C: 4% dining, 1% otherwise. A and C have no fee; assume no caps.
+
+| Strategy | Gross rewards | Fees | Net savings | Extra savings |
+| --- | ---: | ---: | ---: | ---: |
+| A only | $720 | $0 | $720 | $0 |
+| B only | $600 | $60 | $540 | −$180 |
+| C only | $540 | $0 | $540 | −$180 |
+| B groceries, C dining, A other | $960 | $60 | $900 | $180 |
+
+The combination earns $180 more than the best single card on the same forecast. Verify your own card terms, spending and calculations.
+
+</details>
+
+<details class="assignment-guide" markdown="1">
+<summary>Video recording layouts and timing</summary>
+
+Choose one layout:
 
 ![On-camera introduction followed by screen demonstration]({{ site.baseurl }}/assets/spending-examples/camera-intro.svg)
 
@@ -216,7 +189,7 @@ Each scenario uses **$36,000** in spending. The combination yields **$900 in ann
 
 ![On-camera introduction and conclusion with screen demonstration in between]({{ site.baseurl }}/assets/spending-examples/camera-bookends.svg)
 
-Suggested timing: 30–45 seconds for introduction and acquisition; 30–45 seconds for preparation; 60–90 seconds for spending analysis and drill-down; 60–90 seconds for card calculations; and 30 seconds for reflection. Check that your face is visible, voice audible, and workbook readable before exporting.
+Suggested timing: 30–45 sec each for acquisition and preparation; 60–90 sec each for spending analysis and card calculations; 30 sec for reflection. Keep your face visible as shown, audio clear and workbook readable.
 
 </details>
 
