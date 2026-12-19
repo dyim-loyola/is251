@@ -18,22 +18,22 @@ Use your own spending records to discover patterns in your financial habits, for
 
 ### 1. Collect and prepare your data
 
-- Collect at least **100 genuine purchases** over **at least three consecutive months**, including at least **two months of the semester**. If you have fewer than 100 purchases, extend your collection period backward into earlier months until you have enough.
-- You can combine purchases from credit or debit cards, bank statements, payment apps (e.g., Venmo), and cash receipts or spending logs. Count each purchase only once, regardless of payment method. Exclude income, transfers, refunds, reimbursements, and credit-card payments that duplicate recorded purchases.
-- Use actual merchant names unless they reveal sensitive personal information. Organize transactions into at least **five My Spending Categories** that make sense for your personal analysis. You can use or change the original categories assigned by your bank or payment provider.
-- Keep a sanitized **Raw Transactions** worksheet and a separate cleaned **Transactions** table. Include dates, merchant, amount, record ID, and category (cleaned data). Record exclusions and reconcile original, excluded, and eligible record counts. Explain two or three preparation decisions, including one challenging categorization.
+- Collect at least **100 genuine transactions** over **at least three consecutive months**, including at least **two months of the semester**. Purchases should make up most of your data. If you have fewer than 100 eligible transactions, extend your collection period backward into earlier months until you have enough.
+- Combine records from credit or debit cards, bank statements, payment apps (e.g., Venmo), and cash receipts or spending logs. You may also include **income, refunds, and reimbursements** to better understand your financial habits. Label each transaction by type; exclude duplicates, internal transfers, and credit-card payments that duplicate recorded purchases.
+- Use actual merchant names unless they reveal sensitive personal information. Organize purchases into at least **five My Spending Categories** that make sense for your personal analysis. You can use or change the original categories assigned by your bank or payment provider.
+- Keep a sanitized **Raw Transactions** worksheet and a separate cleaned **Transactions** table. Include dates, merchant/source, amount, record ID, transaction type, and category (cleaned data). Record exclusions and reconcile original, excluded, and included record counts. Explain two or three preparation decisions, including one challenging categorization.
 - Include a short data source declaration (source, collection method, and dates) and one small, redacted source sample per month.
 
 ### 2. Analyze your spending
 
-- Use a **PivotTable** to summarize spending by both month and category. Rank your **Top 5 Merchants** by total spending and include purchase counts.
+- Use a **PivotTable** to summarize purchase spending by both month and category. Rank your **Top 5 Merchants** by purchase spending and include purchase counts. Keep income separate; if you include refunds or reimbursements, show them separately and optionally calculate net personal spending after related offsets. Your main analysis should remain focused on spending.
 - Include at least **five meaningful charts or tables** across the project (monthly/category summary, merchant ranking, and card-strategy comparison included). Use at least **two distinct chart types** and justify their selection.
 - Trace one chart or summary finding back to its underlying transactions. Verify totals and one month/category subtotal.
 
 ### 3. Compare credit card rewards
 
 - Research **at least three cash rewards cards**, cite issuer terms and the date checked, and compare each card individually plus at least one combination of two or more cards.
-- Forecast **12 months** of spending using your historical monthly averages, explain adjustments, and use the same forecast in every scenario.
+- Forecast **12 months** of spending using your historical monthly purchase averages, explain adjustments (including any returned purchases), and use the same forecast in every scenario. Do not treat income or reimbursements as purchases or rewards; account for refunds on returned purchases according to issuer terms.
 - Match your purchases to each issuer’s **Card Reward Categories**, which may differ from your own spending categories. Use exact-match **VLOOKUP** to retrieve reward rates and working formulas to calculate rewards, including caps and fees. Count each dollar once per scenario; count each annual fee once per strategy.
 - Show cards used, total spending, gross rewards, annual fees, net savings, and extra savings over the best single card. Check one reward calculation by hand. Assume balances are paid in full and exclude one-time sign-up bonuses.
 
@@ -89,15 +89,18 @@ Open a guide for quick help.
 <details class="assignment-guide" markdown="1">
 <summary>Data preparation and reconciliation example</summary>
 
-Keep the same record ID in Raw Transactions and Transactions. Mark included/excluded records and reconcile the counts.
+Keep the same record ID in Raw Transactions and Transactions. Preserve original amounts in the raw data; in the cleaned table, use a consistent amount convention (e.g., positive magnitudes with a Type column). Match refunds or reimbursements to purchases when possible.
 
-| Record ID | Merchant | Amount | Decision |
+| Record | Source | Amount | Type / decision |
 | --- | --- | ---: | --- |
-| T01 | Grocery Store A | $42.50 | Include — Groceries |
+| T01 | Grocery Store A | $42.50 | Purchase — include |
 | T02 | Card payment | $200.00 | Exclude — duplicate payment |
-| T03 | Coffee Shop B | $5.75 | Include — Dining |
+| T03 | Coffee Shop B | $5.75 | Purchase — include |
+| T04 | Grocery Store A | $10.00 | Refund (T01) — include |
+| T05 | Friend | $5.00 | Reimbursement (T01) — include |
+| T06 | Employer | $100.00 | Income — include |
 
-**Fictional example:** 3 original records − 1 excluded = 2 eligible purchases ($48.25).
+**Fictional example:** 6 records − 1 excluded = 5 included transactions (2 purchases). Gross spending = $48.25; net personal spending = $33.25 after the related refund and reimbursement. Income is separate. For rewards, consider eligible purchases less applicable returns; a reimbursement is not itself a purchase or reward.
 
 </details>
 
@@ -133,16 +136,16 @@ Amazon ranks first by spending; Starbucks ranks first by frequency.
 
 **Prepare and summarize**
 
-1. Select cleaned purchases → Insert → Table. Name it `Transactions`. Use Category for your spending category and add Month with `=TEXT([@Date],"yyyy-mm")`.
-2. Insert → PivotTable. Set **Rows: Category; Columns: Month; Values: Sum of Amount**. Format as currency; double-click a subtotal to see its records.
-3. Create another PivotTable: **Rows: Merchant; Values: Sum and Count of Amount**. Sort by spending, largest first; Value Filters → Top 10 → change to 5.
+1. Select cleaned transactions → Insert → Table. Name it `Transactions`. Use Type to distinguish Purchase, Refund, Reimbursement and Income; add Month with `=TEXT([@Date],"yyyy-mm")`.
+2. Insert → PivotTable. Set **Rows: Category; Columns: Month; Values: Sum of Amount; Filter: Type = Purchase**. Format as currency; double-click a subtotal to see its records.
+3. Create another PivotTable: **Rows: Merchant; Values: Sum and Count of Amount; Filter: Type = Purchase**. Sort by spending, largest first; Value Filters → Top 10 → change to 5.
 4. Select summary data → Insert → a suitable chart. Refresh PivotTables when data changes.
 
 **Formula reference** (adjust table/range names to match your workbook):
 
 | Task | Example formula |
 | --- | --- |
-| Check spending total | `=SUM(Transactions[Amount])` |
+| Check gross spending total | `=SUMIFS(Transactions[Amount],Transactions[Type],"Purchase")` |
 | Forecast annual category spending | Category total ÷ months covered × 12 (include zero-spending months) |
 | Fetch rate | `=VLOOKUP([@[Card/Rate Key]],CardRates[[Key]:[Reward Rate]],2,FALSE)` |
 | Calculate allocation rewards | `=[@[Projected Spend]]*[@[Reward Rate]]` |
@@ -197,9 +200,9 @@ Suggested timing: 30–45 sec each for acquisition and preparation; 60–90 sec 
 
 | Criterion | Excellent | Good | Needs Improvement | Not Met | Points |
 | --- | --- | --- | --- | --- | ---: |
-| **Transaction Data Collection** | At least 100 eligible genuine purchases across at least three consecutive months, including at least two months of the semester (extended backward if needed); clear source declaration and redacted monthly evidence; excludes ineligible records | Genuine data and most source evidence present with minor gaps | Incomplete data, insufficient period, or limited source evidence | Genuine transaction data missing or unsupported | 20 |
-| **Data Organization and Privacy** | Accurate categorization into at least five categories, standardized merchant names, sanitized raw and cleaned tables, accurate record reconciliation, justified preparation decisions, and protected privacy | Generally organized; preparation and reconciliation mostly clear with minor issues | Multiple organization, category, reconciliation, or privacy issues | Preparation missing, data disorganized, or inappropriate disclosure | 15 |
-| **Monthly Spending Analysis** | Accurate spending by both month and category, with clear totals, using a functional Excel PivotTable | Mostly accurate with minor errors | Incomplete summary or several errors | Summary missing or unusable | 20 |
+| **Transaction Data Collection** | At least 100 eligible genuine transactions (primarily purchases) across at least three consecutive months, including at least two months of the semester (extended backward if needed); clear source declaration and redacted monthly evidence; excludes ineligible records | Genuine data and most source evidence present with minor gaps | Incomplete data, insufficient period, or limited source evidence | Genuine transaction data missing or unsupported | 20 |
+| **Data Organization and Privacy** | Accurate categorization into at least five spending categories, clear transaction types, standardized merchant/source names, sanitized raw and cleaned tables, accurate record reconciliation, justified preparation decisions, and protected privacy | Generally organized; preparation and reconciliation mostly clear with minor issues | Multiple organization, category, reconciliation, or privacy issues | Preparation missing, data disorganized, or inappropriate disclosure | 15 |
+| **Monthly Spending Analysis** | Accurate purchase spending by month and category using a functional Excel PivotTable; other transaction types handled separately if included | Mostly accurate with minor errors | Incomplete summary or several errors | Summary missing or unusable | 20 |
 | **Charts and Tables** | At least five clear, accurate charts or tables, including Top 5 Merchants; at least two appropriate distinct chart types with justification | Most required visuals present, including merchant analysis, with minor issues in chart selection or justification | Too few visuals, missing merchant analysis, fewer than two chart types, or inadequate justification | Visual analysis missing | 15 |
 | **Card Comparison and Savings Calculations** | At least three cards individually and one combination; correct rate matching, allocation, caps, fees, net savings, and extra savings, with working calculations | Comparison and calculations mostly correct with minor errors | Incomplete comparison or several calculation errors | Comparison or working calculations missing | 25 |
 | **Findings and Financial Reflection** | Specific evidence connects expectations, personal experiences, spending trends, card recommendation, and a realistic budget change with estimated impact | Findings and personal insights generally supported with minor gaps | Findings or proposed changes weakly connected to data and personal experience | Meaningful evidence-based reflection missing | 20 |
