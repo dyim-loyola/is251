@@ -17,10 +17,14 @@ Reflect on what you have learned across the modules completed so far. This first
 
 Record your screen, face, and voice together. Explain your learning as you actively navigate your work using your mouse, touchpad, keyboard, or an accessible equivalent.
 
-- Explain one course concept that reinforced, challenged, or changed your thinking.
-- Show and explain one contribution you made (e.g., a Loom annotation, Miro sticky note, or group discussion).
-- Describe one idea from a classmate that helped you understand the topic differently.
+**Show, don't just tell.** Use your cursor to point to specific evidence on screen as you explain:
+
+- **What you learned:** Open a learning module and highlight a key concept, or navigate to a specific moment in a Loom video that challenged your thinking. Explain why it mattered.
+- **What you contributed:** Open the class Miro board and point to your own sticky note or activity response, or show a Loom annotation you posted. Explain your contribution.
+- **What you learned from others:** Point to a classmate's contribution on Miro or Loom and explain how their idea helped you see the topic differently.
 - Connect these experiences to how your understanding has developed across the modules.
+
+These are examples, not additional tasks. Choose evidence that best illustrates your learning.
 
 If your contribution was a discussion without a visual artifact, show the relevant course material and explain your role. Protect classmates' private information.
 
