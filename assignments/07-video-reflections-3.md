@@ -11,11 +11,11 @@ permalink: /assignments/07-video-reflections-3/
 
 ## 🔍 Overview
 
-Reflect on what you have learned **since Video Reflection 2**, through this week. Focus on new concepts and hands-on skills rather than repeating your earlier reflection. Connect what you learned to what you can now understand or do differently.
+Reflect on new learning **since Video Reflection 2**, through this week. Choose the **opposite focus** from Reflection 2: if you chose course concepts, focus on hands-on skills this time; if you chose hands-on skills, focus on course concepts. Do not repeat your earlier reflection. Connect what you learned to what you can now understand or do differently.
 
 ## 🖼️ Create One Visual Reflection Slide
 
-Create **one slide** in PowerPoint or Google Slides that connects two areas of your learning:
+Create **one slide** in PowerPoint or Google Slides focused on the area you did not choose for Reflection 2:
 
 - **Course concepts:** Key ideas from the learning modules and main course topics that changed or deepened your understanding.
 - **Hands-on skills:** What you learned by doing labs and homework. Show examples of your own work and what you can now do or understand.
@@ -27,7 +27,7 @@ Post your completed slide as an image on **this week's Miro board**. Include you
 <details class="assignment-guide" markdown="1">
 <summary>Quick guide: Create and post your visual slide</summary>
 
-1. Open PowerPoint or Google Slides and create one slide. For example, use one area for course concepts and another for hands-on skills, with an arrow or visual connection between them.
+1. Open PowerPoint or Google Slides and create one slide. For a conceptual reflection, use a diagram to connect key ideas. For a hands-on reflection, use screenshots or a visual sequence to show how you developed a skill.
 2. Add meaningful visuals, short labels, and optional speaker notes below the slide. [PowerPoint notes](https://support.microsoft.com/en-us/powerpoint/training/add-speaker-notes-to-your-slides) · [Google Slides notes](https://support.google.com/a/users/answer/10665800?hl=en).
 3. Save or download the slide as an image (PNG or JPEG), or take a screenshot of the slide itself. Upload it to this week's Miro board. Check that the slide is readable and does not reveal private information. Speaker notes stay in your original presentation and do not appear on the image.
 
@@ -37,8 +37,8 @@ Post your completed slide as an image on **this week's Miro board**. Include you
 
 Record your **screen, face, and voice together**. Open your slide on Miro and point to its visuals as you explain:
 
-- Which concepts mattered to you, and why?
-- What did you learn from your labs or homework? Show a specific example of your work on the slide or open it on screen.
+- Explain what you learned in your chosen area and why it mattered.
+- Show specific evidence: for **course concepts**, highlight a module, diagram, or Loom moment; for **hands-on skills**, show your lab or homework artifact on the slide or open it on screen.
 - How did a classmate's idea, Miro contribution, or Loom comment help you understand something differently?
 
 Use the slide as a visual guide, actively navigate your screen, and speak in your own words rather than reading your speaker notes. A natural, single-take walkthrough is encouraged; editing and polished production are not expected. Protect private information, and contact the instructor if you need an accessible recording alternative.
@@ -61,8 +61,8 @@ Full credit requires participation, including attendance, surveys or polls, Miro
 
 | Component | Evidence | Points |
 | --- | --- | ---: |
-| Course learning | Visual slide and explanation connect key concepts to your developing understanding | 20 |
-| Hands-on learning and contribution | Shows specific evidence from labs, homework, or related class activities and explains what you learned | 20 |
+| Learning in chosen area | Explains how understanding of course concepts or hands-on skills developed | 20 |
+| Visual slide and evidence | Uses meaningful visuals and shows specific evidence from modules, labs, homework, or class activities relevant to the chosen focus | 20 |
 | Learning from others | Explains a helpful peer contribution | 10 |
 
 Focus on what you **learned, practiced, and reconsidered**. Thoughtful reflection and meaningful evidence matter more than design or production polish.
