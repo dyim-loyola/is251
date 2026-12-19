@@ -18,7 +18,8 @@ Use your own spending records to discover patterns in your financial habits, for
 
 ### 1. Collect and prepare your data
 
-- Collect at least **100 genuine purchases** over **three consecutive months**, including at least **two months of the semester**. Exclude income, transfers, refunds, reimbursements, and duplicate credit-card payments.
+- Collect at least **100 genuine purchases** over **at least three consecutive months**, including at least **two months of the semester**. If you have fewer than 100 purchases, extend your collection period backward into earlier months until you have enough.
+- You can combine purchases from credit or debit cards, bank statements, payment apps (e.g., Venmo), and cash receipts or spending logs. Count each purchase only once, regardless of payment method. Exclude income, transfers, refunds, reimbursements, and credit-card payments that duplicate recorded purchases.
 - Use actual merchant names unless they reveal sensitive personal information. Organize transactions into at least **five categories**.
 - Keep a sanitized **Raw Transactions** worksheet and a separate cleaned **Transactions** table. Include dates, merchant, amount, record ID, and category (cleaned data). Record exclusions and reconcile original, excluded, and eligible record counts. Explain two or three preparation decisions, including one challenging categorization.
 - Include a short data source declaration (source, collection method, and dates) and one small, redacted source sample per month.
@@ -221,7 +222,7 @@ Suggested timing: 30–45 seconds for introduction and acquisition; 30–45 seco
 
 | Criterion | Excellent | Good | Needs Improvement | Not Met | Points |
 | --- | --- | --- | --- | --- | ---: |
-| **Transaction Data Collection** | At least 100 eligible genuine purchases across three consecutive months, including at least two months of the semester; clear source declaration and redacted monthly evidence; excludes ineligible records | Genuine data and most source evidence present with minor gaps | Incomplete data, insufficient period, or limited source evidence | Genuine transaction data missing or unsupported | 20 |
+| **Transaction Data Collection** | At least 100 eligible genuine purchases across at least three consecutive months, including at least two months of the semester (extended backward if needed); clear source declaration and redacted monthly evidence; excludes ineligible records | Genuine data and most source evidence present with minor gaps | Incomplete data, insufficient period, or limited source evidence | Genuine transaction data missing or unsupported | 20 |
 | **Data Organization and Privacy** | Accurate categorization into at least five categories, standardized merchant names, sanitized raw and cleaned tables, accurate record reconciliation, justified preparation decisions, and protected privacy | Generally organized; preparation and reconciliation mostly clear with minor issues | Multiple organization, category, reconciliation, or privacy issues | Preparation missing, data disorganized, or inappropriate disclosure | 15 |
 | **Monthly Spending Analysis** | Accurate spending by both month and category, with clear totals, using a functional Excel PivotTable | Mostly accurate with minor errors | Incomplete summary or several errors | Summary missing or unusable | 20 |
 | **Charts and Tables** | At least five clear, accurate charts or tables, including Top 5 Merchants; at least two appropriate distinct chart types with justification | Most required visuals present, including merchant analysis, with minor issues in chart selection or justification | Too few visuals, missing merchant analysis, fewer than two chart types, or inadequate justification | Visual analysis missing | 15 |
