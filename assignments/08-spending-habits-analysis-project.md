@@ -62,15 +62,11 @@ The instructor may ask for a brief follow-up walkthrough to understand your work
 
 ## 🎥 Video Demonstration
 
-Record a **3–5 minute** walkthrough using [Microsoft Clipchamp](https://is251-course-guides.dobinyim.chatgpt.site/clipchamp-recording). Think of it as explaining your analysis to a colleague:
+### Video Walkthrough (5–7 minutes)
 
-- Show your face, actively navigate your workbook using your mouse, touchpad, keyboard, or an accessible equivalent, and speak in your own words. Brief notes are welcome; avoid reading a script.
-- Show how you acquired the data using a sanitized export, receipts, or redacted source screen. Demonstrate raw-to-cleaned preparation and reconciliation.
-- Show your PivotTable, Top 5 Merchants, two chart choices, and a drill-down to individual transactions.
-- Demonstrate VLOOKUP, reward calculations, scenario comparison, and one accuracy check.
-- Explain a personal discovery and a realistic spending change.
+Teach a colleague how to follow selected parts of your analysis. Using sanitized data, show how you prepared or reconciled transactions, trace one summary finding to the underlying transactions, and demonstrate one reward calculation and accuracy check. Explain one personal discovery using evidence from your workbook.
 
-Natural pauses, corrections, and informal explanations are welcome. Understanding matters more than presentation polish. If an accessibility need affects your recording, discuss an equivalent approach with the instructor.
+You may prepare a script, but don’t read it aloud. Use brief notes if helpful. Connect a few of your Form responses to what you show. Don’t read the questions and answers one by one. Keep private financial information off screen.
 
 ## 📤 Submission
 
@@ -79,6 +75,9 @@ Submit these three items through Moodle:
 1. **Excel workbook (.xlsx)** — raw and cleaned records, source declaration and redacted monthly samples, reconciliation, working formulas, card rates and sources, reward estimates, scenarios, charts and tables, AI-use disclosure, and any reflection responses not covered by the form.
 2. **[Microsoft Form write-up](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=jwquMN88_USvNCeL9jm4XZxxOpXwxOZDse9j-9iVSRdUQzBOQk5VOVMwUko2MENBTVhDQkdUT1VXUy4u)** — findings and reflection.
 3. **Video (.mp4 or .webm)** — 3–5 minute guided walkthrough.
+
+> **Form Submission Reminder**\
+> After submitting the Microsoft Form, select the checkbox to receive a confirmation email and make sure it arrives. You don’t need to submit the email; keep it as your record of submission. You may submit the Form more than once before the deadline. The latest submission received by the deadline will be used for grading.
 
 Name your files clearly, preserve working formulas, and confirm that no sensitive information is visible.
 
@@ -206,6 +205,6 @@ Suggested timing: 30–45 sec each for acquisition and preparation; 60–90 sec 
 | **Charts and Tables** | At least five clear, accurate charts or tables, including Top 5 Merchants; at least two appropriate distinct chart types with justification | Most required visuals present, including merchant analysis, with minor issues in chart selection or justification | Too few visuals, missing merchant analysis, fewer than two chart types, or inadequate justification | Visual analysis missing | 15 |
 | **Card Comparison and Savings Calculations** | At least three cards individually and one combination; correct rate matching, allocation, caps, fees, net savings, and extra savings, with working calculations | Comparison and calculations mostly correct with minor errors | Incomplete comparison or several calculation errors | Comparison or working calculations missing | 25 |
 | **Findings and Financial Reflection** | Specific evidence connects expectations, personal experiences, spending trends, card recommendation, and a realistic budget change with estimated impact | Findings and personal insights generally supported with minor gaps | Findings or proposed changes weakly connected to data and personal experience | Meaningful evidence-based reflection missing | 20 |
-| **Video Demonstration** | Authentic 3–5 minute guided walkthrough with visible face, active interaction with the actual analysis, own-word explanations, acquisition and preparation, drill-down, charts, calculations, and reflection | Actively demonstrates understanding in own words with visible face; occasional reliance on notes or minor omissions | Limited interaction, heavy reliance on a script, missing face visibility without an agreed equivalent, or incomplete demonstration | Video missing or does not meaningfully demonstrate the student’s work and understanding | 20 |
+| **Video Demonstration** | Authentic 5–7 minute walkthrough that teaches preparation, analysis, and reward calculations; shows an accuracy check and connects a personal finding to evidence. | Demonstrates and explains most required steps, with minor gaps. | Mostly reports conclusions; process, checks, or supporting evidence are unclear. | Missing or does not meaningfully demonstrate the work. | 20 |
 | **Submission Completeness and Professionalism** | Excel workbook, form, and video are complete, reviewable, and professionally presented with source and AI-use declarations | Mostly complete with minor issues | Several elements missing or unclear | Substantially incomplete | 15 |
 | | | | | **Total** | **150** |
