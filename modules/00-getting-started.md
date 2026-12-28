@@ -123,6 +123,12 @@ Use Moodle to review assignment status, instructor feedback, and grades. When ch
 - **Miro access problem:** Confirm that you joined with your Loyola email and allow 24–48 hours.
 - **Broken website or video link:** Send the instructor the module name and a screenshot of the problem.
 
+## 💼 Set Up LinkedIn Learning Premium
+
+Loyola students can set up a LinkedIn Learning Premium account through the university. Use your Loyola account to access professional courses, skill-building resources, and certificates.
+
+[View Loyola LinkedIn setup information →](https://www.loyola.edu/department/career-center/resources/building-professional-relationships/linkedin.html)
+
 ## 🎯 Getting Started Learning Objectives
 
 After completing this orientation, you should be able to:
