@@ -4,7 +4,7 @@ title: "Modules"
 permalink: /modules/
 ---
 
-<header class="page-title"><p class="eyebrow">Course materials</p><h1>Modules</h1><p>Weekly course content, preparation, concepts, and activities.</p></header>
+<header class="page-title"><p class="eyebrow">Course materials</p><h1>Modules</h1></header>
 
 <div class="card-list"><a class="index-card" href="{{ site.baseurl }}/modules/00-getting-started/"><span class="number-badge">00</span><span class="card-copy"><strong>Getting Started</strong><small>2026-09-01</small></span><span class="card-arrow" aria-hidden="true">→</span></a>
 <a class="index-card" href="{{ site.baseurl }}/modules/01-introduction-to-information-systems/"><span class="number-badge">01</span><span class="card-copy"><strong>Introduction to Information Systems</strong><small>2026-09-01</small></span><span class="card-arrow" aria-hidden="true">→</span></a>
