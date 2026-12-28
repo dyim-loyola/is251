@@ -227,7 +227,21 @@ You may prepare a script, but don’t read it aloud. Use brief notes if helpful.
 > **Form Submission Reminder**\
 > After submitting the Microsoft Form, select the checkbox to receive a confirmation email and make sure it arrives. You don’t need to submit the email; keep it as your record of submission. You may submit the Form more than once before the deadline. The latest submission received by the deadline will be used for grading.
 
-## ✅ Grading Rubric## ✅ Grading Rubric — 100 Points
+## ✅ Grading Rubric — 100 Points
+
+| Criterion | Excellent | Good | Needs Improvement | Not Met | Points |
+|---|---|---|---|---|---:|
+| **Stock Data Collection** | Retrieves the selected eligible company’s most recent two-year daily Date and Close history with a working `STOCKHISTORY` formula and at least 500 valid records. | Data is mostly complete with a minor date-range, formula, or record issue. | Data is incomplete, has fewer than 500 records, or contains significant retrieval problems. | Stock data or usable retrieval is missing. | 15 |
+| **Data Cleaning and Organization** | Dates and values are valid, duplicates are removed, data is sorted and clearly organized, and worksheets are named and labeled. | Data is generally clean and organized with minor issues. | Multiple cleaning, date, duplicate, or organization issues remain. | Data is disorganized or unusable. | 10 |
+| **Predictor Selection and Sources** | Includes three numeric predictors with dated histories, clearly named worksheets, recorded sources, and proxy labels when applicable. | Three predictors are present with minor explanation, date, or source gaps. | Predictors or supporting histories are incomplete or weakly documented. | Predictors or sources are missing. | 10 |
+| **VLOOKUP and Date Matching** | Working exact-match VLOOKUP formulas match all three predictors by date; unmatched dates are checked and handled without substituting zero. | Most formulas and matches work with minor errors. | Several formula or matching errors affect the merged data. | VLOOKUP matching is missing or unusable. | 10 |
+| **Chart Quality** | Stock-price line chart has readable formatting, a descriptive title, and labeled date and closing-price axes. | Chart is mostly correct with minor formatting or labeling issues. | Chart is incomplete or difficult to interpret. | Chart is missing. | 5 |
+| **Daily Forecast and Residual Comparison** | Uses the rolling 20-trading-day `FORECAST.LINEAR` method to produce daily predicted closes and residuals, compares predicted with actual closes by date, and correctly explains residual direction. | Forecast, comparison, and residuals are present with minor errors or omissions. | Forecasting or comparison is incomplete, difficult to follow, or contains substantial errors. | Daily predictions and actual-price comparison are missing. | 10 |
+| **Regression Analysis** | Regression uses the correct company close and three predictors and includes the required observations, coefficients, R-squared, adjusted R-squared, and p-values. | Regression is mostly correct with minor omissions. | Variable selection or output has errors that reduce reliability. | Regression is missing or unusable. | 15 |
+| **Interpretation and Limitations** | Accurately explains R-squared and p-values, identifies significant predictors, discusses a result, and states a meaningful limitation without giving an investment recommendation. | Interpretation is generally correct with minor gaps. | Explanations are limited or contain notable errors. | Interpretation is missing or substantially incorrect. | 10 |
+| **Video Demonstration** | Teaches and demonstrates stock data retrieval, date matching, and analysis; explains the daily predicted-versus-actual comparison and selected results using workbook evidence in 3–5 minutes. | Covers most required steps with minor omissions. | Mostly summarizes results or gives little guidance on how to repeat the process. | Missing or does not meaningfully demonstrate the analysis. | 10 |
+| **Professionalism and Submission Completeness** | Workbook, form, and video are complete, clearly labeled, reviewable, and include sources. | Submission is mostly complete with minor issues. | Several required elements or labels are missing. | Submission is substantially incomplete. | 5 |
+| | | | | **Total** | **100** |
 
 | Criterion | Excellent | Good | Needs Improvement | Not Met | Points |
 |---|---|---|---|---|---:|
