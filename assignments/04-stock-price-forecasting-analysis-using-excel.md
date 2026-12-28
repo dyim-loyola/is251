@@ -16,7 +16,7 @@ permalink: /assignments/04-stock-price-forecasting-analysis-using-excel/
 
 In this assignment, you will investigate factors that may be associated with a publicly traded company’s stock price.
 
-You will collect approximately two years of daily stock prices from Yahoo Finance, combine the stock data with three predictor variables, and use Excel to run a regression analysis. You will then explain what the results mean.
+You will retrieve approximately two years of daily stock prices and three predictor variables in Excel, compare daily predicted and actual closing prices, and use multiple regression to analyze relationships between the selected predictors and the company’s stock price. You will explain what both analyses show.
 
 The purpose is not to predict whether someone should buy or sell the stock. Instead, you will practice preparing real-world data and determining whether selected variables are meaningfully related to stock-price changes.
 
@@ -210,6 +210,7 @@ The Excel workbook must contain:
 - The original stock-data worksheet
 - Separate worksheets for predictor data
 - The final merged dataset
+- Daily Actual Close, Predicted Close, and Residual columns from the rolling 20-trading-day forecast
 - Working `VLOOKUP` formulas
 - A stock-price line chart
 - Regression results
@@ -242,17 +243,3 @@ You may prepare a script, but don’t read it aloud. Use brief notes if helpful.
 | **Video Demonstration** | Teaches and demonstrates stock data retrieval, date matching, and analysis; explains the daily predicted-versus-actual comparison and selected results using workbook evidence in 3–5 minutes. | Covers most required steps with minor omissions. | Mostly summarizes results or gives little guidance on how to repeat the process. | Missing or does not meaningfully demonstrate the analysis. | 10 |
 | **Professionalism and Submission Completeness** | Workbook, form, and video are complete, clearly labeled, reviewable, and include sources. | Submission is mostly complete with minor issues. | Several required elements or labels are missing. | Submission is substantially incomplete. | 5 |
 | | | | | **Total** | **100** |
-
-| Criterion | Excellent | Good | Needs Improvement | Not Met | Points |
-|---|---|---|---|---|---:|
-| **Stock Data Collection** | Correct company data, most recent two-year period, at least 500 records, and only Date and Close retained | Mostly complete with minor date-range or cleaning issues | Incomplete period, fewer than 500 records, or unnecessary columns remain | Minimal or missing stock data | 15 |
-| **Data Cleaning and Organization** | Dates and values are valid, duplicates removed, tables and filters used, and worksheets clearly organized | Data is generally clean with minor issues | Multiple formatting, duplicate, or organization problems | Data is disorganized or unusable | 10 |
-| **Predictor Selection and Sources** | Three meaningful predictors are included, explained, and properly sourced | Three predictors included with minor explanation or citation gaps | Predictors are incomplete or weakly justified | Predictors or sources are missing | 10 |
-| **VLOOKUP and Date Matching** | All predictors are accurately matched by Date using working exact-match VLOOKUP formulas | Most formulas work with minor unmatched records or errors | Several formula or matching errors | VLOOKUP is missing or does not work | 15 |
-| **Chart Quality** | Line chart is accurate, readable, labeled, and professionally formatted | Chart is mostly correct with minor formatting issues | Chart is incomplete or difficult to interpret | Chart is missing | 5 |
-| **Regression Analysis** | Regression uses the correct dependent and independent variables and includes complete output | Regression is mostly correct with minor errors | Incorrect selections or incomplete results reduce reliability | Regression is missing or unusable | 15 |
-| **Interpretation and Limitations** | R-squared and p-values are accurately explained; findings and limitations are thoughtful | Interpretation is generally correct with minor gaps | Explanations show limited understanding or contain errors | Interpretation is missing | 15 |
-| **Video Demonstration** | Teaches and demonstrates stock data retrieval, date matching, and analysis; explains the daily predicted-versus-actual comparison and selected results using workbook evidence. | Covers most required steps with minor omissions. | Mostly summarizes results or gives little guidance on how to repeat the process. | Missing or does not meaningfully demonstrate the analysis. | 10 |
-| **Professionalism and Submission Completeness** | All files are submitted, clearly named, well organized, and properly cited | Submission is mostly complete with minor issues | Several required elements are missing or unclear | Submission is substantially incomplete | 5 |
-|  |  |  |  | **Total** | **100** |
-
