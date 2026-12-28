@@ -76,20 +76,20 @@ If you use a broad-market predictor and Excel cannot retrieve the index’s hist
 
 **SPY — S&P 500 tracking ETF:**
 ```excel
-=STOCKHISTORY("ARCX:SPY",$A$1,$A$2,0,1,0,1)
+=STOCKHISTORY("ARCX:SPY",$D$1,$D$2,0,1,0,1)
 ```
 
 **QQQ — Nasdaq-100 tracking ETF:**
 ```excel
-=STOCKHISTORY("XNAS:QQQ",$A$1,$A$2,0,1,0,1)
+=STOCKHISTORY("XNAS:QQQ",$D$1,$D$2,0,1,0,1)
 ```
 
 **DIA — Dow Jones Industrial Average tracking ETF:**
 ```excel
-=STOCKHISTORY("ARCX:DIA",$A$1,$A$2,0,1,0,1)
+=STOCKHISTORY("ARCX:DIA",$D$1,$D$2,0,1,0,1)
 ```
 
-Enter the start date in A1 and the end date in A2 on each worksheet. Each formula returns the dates and closing prices.
+Enter the start date in D1 and the end date in D2 on each worksheet so the input dates do not overlap the results that spill from A1. Each formula returns the dates and closing prices.
 
 ## 5. Merge the Predictor Data Using VLOOKUP
 
