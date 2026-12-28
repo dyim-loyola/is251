@@ -147,21 +147,16 @@ Your mission: **Evaluate changes in sales over time** using Excel.
 
 ## 🎥 Video Demonstration (3–5 Minutes)
 
-Create a screen-recorded video demonstrating your completed Excel workbook.
+Teach a classmate how to follow key parts of your sales analysis. Briefly orient them to your workbook, then demonstrate a formula or function, how you created the Spring graph, and how to read one PivotTable result. Explain one sales insight using evidence from your workbook.
 
-In your video:
-
-- Show how your workbook is organized
-- Demonstrate at least one formula or function you used
-- Show and explain your graph and PivotTable
-- Explain one important sales insight supported by your analysis
-- Describe one step you took to check your work for accuracy
+You may prepare a script, but don’t read it aloud. Use brief notes if helpful. Connect a few of your Form responses to the work you show. Don’t read the questions and answers one by one.
 
 Submit the recording as an `.mp4` or `.webm` file.
 
----
+> **Form Submission Reminder**\
+> After submitting the Microsoft Form, select the checkbox to receive a confirmation email and make sure it arrives. You don’t need to submit the email; keep it as your record of submission. You may submit the Form more than once before the deadline. The latest submission received by the deadline will be used for grading.
 
-## Grading Rubric: Excel Data Analysis & Visualization for Sales Campaigns (100 Points Total)
+## Grading Rubric:## Grading Rubric: Excel Data Analysis & Visualization for Sales Campaigns (100 Points Total)
 
 ### 🔹 Part 1: Technical Skills (50 Points)
 
@@ -185,7 +180,7 @@ Submit the recording as an `.mp4` or `.webm` file.
 | **Clarity & Organization** | Written responses are well-structured, concise, and professional. | Responses are mostly clear; some minor organizational issues. | Responses lack clarity or logical flow. | Responses are unclear, disorganized, or hard to follow. |
 | **Use of Data References** | Frequently references specific data points, charts, or tables to justify conclusions. | References data occasionally but not consistently. | Rarely references data; conclusions mostly unsupported. | No references to data in conclusions. |
 
-| **Video Demonstration** | Clearly demonstrates formulas, graph, PivotTable, and a supported insight within 3–5 minutes. | Demonstrates most required elements with minor gaps. | Demonstration is incomplete or explanations are unclear. | Video is missing or does not demonstrate the workbook. |
+| **Video Demonstration** | Clearly teaches and demonstrates the required workbook steps, explains a supported sales insight, and connects selected written responses to evidence on screen. | Demonstrates and explains most required steps, with minor gaps. | Mostly reports results; steps or evidence are difficult to follow. | Missing or does not meaningfully demonstrate the workbook. |
 
 > Total (out of 25): \_\_\_\_ / 25
 
