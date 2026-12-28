@@ -11,7 +11,7 @@ next_url: null
 next_label: null
 ---
 
-# Module 13: Security Privacy and Ethics
+# Module 14: Information Security and Ethics
 
 ## 📝Overview
 
