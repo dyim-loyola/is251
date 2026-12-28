@@ -11,7 +11,7 @@ next_url: "/modules/02-strategic-use-of-information-systems/"
 next_label: "02 Strategic Use of Information Systems"
 ---
 
-# Module 01: Introduction to Information Systems
+# Module 1 Introduction to Information Systems
 
 ## 📋 Module Overview
 
