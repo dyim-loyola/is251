@@ -11,7 +11,7 @@ next_url: "/modules/12-systems-analysis-and-design/"
 next_label: "12 Systems Analysis and Design"
 ---
 
-# Module 11: Artificial Intelligence AI
+# Module 12: Artificial Intelligence
 
 ## 🤖 Overview
 
