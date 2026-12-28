@@ -11,7 +11,7 @@ next_url: "/modules/07-business-analytics/"
 next_label: "07 Business Analytics"
 ---
 
-# Module 06: Social Computing
+# Module 7: Social Computing
 
 ## 📘 Overview
 
