@@ -11,7 +11,7 @@ next_url: "/modules/03-data-and-knowledge-management/"
 next_label: "03 Data and Knowledge Management"
 ---
 
-# Module 02: Strategic Use of Information Systems
+# Module 2: Strategic Use of Information System
 
 ## 📋 Module Overview
 
