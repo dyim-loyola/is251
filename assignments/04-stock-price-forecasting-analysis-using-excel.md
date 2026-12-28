@@ -192,7 +192,7 @@ In D22, calculate the forecast residual, then fill down:
 
 Leave the forecast and forecast-residual cells blank for the first 20 data rows because there are not yet 20 earlier observations. A positive forecast residual means the actual close was higher than the forecast; a negative value means it was lower.
 
-The regression residual and rolling-forecast residual answer different questions: each is actual close minus the prediction from its own model. Keep them clearly labeled and separate. Use the provided **SBUX Demo-solution.xlsx** as a sample of the regression results and daily rolling-forecast columns. SBUX is the instructor’s sample and remains unavailable as a student company choice.
+The two residual columns belong to different models, so keep them clearly labeled and separate. The regression residual is part of the regression output and supports the regression comparison. The forecast residual measures the rolling forecast’s error and is the residual to interpret for the forecasting task. You are not asked to compare the two residual series or decide which model is more accurate. Use the provided **SBUX Demo-solution.xlsx** as a sample of the regression results and daily rolling-forecast columns. SBUX is the instructor’s sample and remains unavailable as a student company choice.
 
 ## 8. Interpret the Results
 
@@ -235,7 +235,7 @@ The Excel workbook must contain:
 
 ### Video Walkthrough (3–5 minutes)
 
-Teach a classmate how to follow your analysis. Show your company’s `STOCKHISTORY` formula, demonstrate a working exact-match VLOOKUP, and explain your chart and regression results. Show the IF comparison of actual and regression-predicted prices, then show the separate rolling 20-day forecast and forecast residual. Explain how the two models differ, and discuss one finding and one limitation using evidence from your workbook.
+Teach a classmate how to follow your analysis. Show your company’s `STOCKHISTORY` formula, demonstrate a working exact-match VLOOKUP, and explain your chart and regression results. Show the IF comparison of actual and regression-predicted prices, then show the separate rolling 20-day forecast and forecast residual. Briefly explain what each model uses to make a prediction; you do not need to compare their residuals. Discuss one finding and one limitation using evidence from your workbook.
 
 You may prepare a script, but don’t read it aloud. Use brief notes if helpful. Connect a few of your Form responses to the work you show. Don’t read the questions and answers one by one.
 
