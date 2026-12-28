@@ -11,7 +11,7 @@ next_url: "/modules/13-security-privacy-and-ethics/"
 next_label: "13 Security Privacy and Ethics"
 ---
 
-# Module 12: Systems Analysis and Design
+# Module 13: Information Systems Analysis and Design
 
 ## 📝 Module Overview
 
