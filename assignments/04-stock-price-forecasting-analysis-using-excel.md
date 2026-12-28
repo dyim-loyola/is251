@@ -16,7 +16,7 @@ permalink: /assignments/04-stock-price-forecasting-analysis-using-excel/
 
 In this assignment, you will investigate factors that may be associated with a publicly traded company’s stock price.
 
-You will retrieve approximately two years of daily stock prices and three predictor variables in Excel, compare daily predicted and actual closing prices, and use multiple regression to analyze relationships between the selected predictors and the company’s stock price. You will explain what both analyses show.
+You will retrieve approximately two years of daily stock prices and three predictor variables in Excel, run a multiple regression, and use its predicted and actual closing prices to calculate and interpret residuals. You will explain what the regression results show.
 
 The purpose is not to predict whether someone should buy or sell the stock. Instead, you will practice preparing real-world data and determining whether selected variables are meaningfully related to stock-price changes.
 
@@ -29,7 +29,7 @@ By completing this assignment, you will learn how to:
 - Combine datasets by matching their Date columns.
 - Use `VLOOKUP` with an exact match.
 - Create and format a line chart.
-- Run a multiple regression using the Analysis ToolPak or Microsoft Copilot.
+- Run a multiple regression using Excel’s Analysis ToolPak.
 - Use the `IF` function to compare actual and predicted stock prices.
 - Interpret R-squared and p-values.
 - Evaluate the limitations of a statistical model.
@@ -145,54 +145,26 @@ The chart must include:
 
 ## 7. Run the Regression
 
-Choose one of the following methods.
-
-### Option A: Analysis ToolPak
-
-Use Excel’s **Data Analysis ToolPak** to run a regression:
+Use Excel’s **Data Analysis ToolPak** to run a multiple regression:
 
 - **Dependent variable:** the company’s closing stock price
 - **Independent variables:** the three predictor columns
 
-Place the regression output on a new worksheet named `Regression Results`.
-
-### Option B: Microsoft Copilot
-
-Open the completed table in Excel 365 and select Copilot. Replace the bracketed items in this prompt with your exact column names:
-
-> Using my Excel table, run a multiple regression with **[Company Close]** as the dependent variable and **[Predictor 1]**, **[Predictor 2]**, and **[Predictor 3]** as the independent variables. Exclude rows with missing values. Show the number of observations, coefficients, R-squared, adjusted R-squared, and p-values. Explain the results in simple language and identify any data-quality concerns.
-
-Review Copilot’s response and confirm that it used the correct dependent and independent variables. Place or copy the results into a worksheet named `Regression Results`.
+Select the **Residuals** option so the output includes the predicted close, residual, and actual close for each observation. Place the regression output on a new worksheet named `Regression Results`.
 
 ### Compare Regression Predictions with Actual Prices Using IF
 
-Keep the regression output’s **Predicted Close**, **Residual**, and **Actual Close** values. The regression residual is **Actual Close − Predicted Close**. Add a **Comparison** column and use the `IF` function to label whether the actual close was above, below, or equal to the regression prediction. For the SBUX sample layout, enter this formula in E28 and fill it down:
+The regression residual is **Actual Close − Predicted Close**. Add a **Comparison** column beside the regression residual output. Use `IF` to test whether the residual is positive, negative, or zero. This is equivalent to comparing Actual Close with Predicted Close; do not compare the residual directly with the actual price.
+
+In the SBUX sample layout, column B is Predicted SBUX, column C is Residuals, column D is Actual, and column E is Recommendation. Rename the column E heading to **Comparison**. Enter this formula in E28 and fill it down:
 
 ```excel
-=IF(D28>B28,"Above prediction",IF(D28<B28,"Below prediction","Equal to prediction"))
+=IF(C28>0,"Actual above predicted",IF(C28<0,"Actual below predicted","Actual equals predicted"))
 ```
 
-Here, column B is Predicted SBUX, column D is Actual, and column E is Comparison. If your regression output uses different columns or starts on a different row, adjust the cell references. A positive regression residual corresponds to “Above prediction”; a negative residual corresponds to “Below prediction.” The IF label summarizes the residual’s direction and is included to practice conditional logic. It is not a Buy, Sell, or Hold recommendation.
+A positive residual means Actual Close is above Predicted Close; a negative residual means it is below; zero means they are equal. This comparison is for interpreting the regression output and practicing conditional logic. It is not a Buy, Sell, or Hold recommendation. If your regression output uses different columns or starts on a different row, adjust the references.
 
-### Create a Separate 20-Day Rolling Forecast
-
-On the main stock-data worksheet, add columns for **20-Day Forecast** and **Forecast Residual** after the stock data and predictor columns. Use each day’s date and actual closing price to calculate a linear trend forecast from the preceding 20 trading days. For example, if Date is in column A and Actual Close is in column B, with the first data row in row 2, enter this formula in C22:
-
-```excel
-=FORECAST.LINEAR(A22,B2:B21,A2:A21)
-```
-
-The ranges are intentionally relative. When filled down, C23 should use B3:B22 and A3:A22, so each forecast uses exactly the prior 20 trading days. Do not lock the first row in the ranges with `$`, because doing so would make the window expand instead of roll.
-
-In D22, calculate the forecast residual, then fill down:
-
-```excel
-=B22-C22
-```
-
-Leave the forecast and forecast-residual cells blank for the first 20 data rows because there are not yet 20 earlier observations. A positive forecast residual means the actual close was higher than the forecast; a negative value means it was lower.
-
-The two residual columns belong to different models, so keep them clearly labeled and separate. The regression residual is part of the regression output and supports the regression comparison. The forecast residual measures the rolling forecast’s error and is the residual to interpret for the forecasting task. You are not asked to compare the two residual series or decide which model is more accurate. Use the provided **SBUX Demo-solution.xlsx** as a sample of the regression results and daily rolling-forecast columns. SBUX is the instructor’s sample and remains unavailable as a student company choice.
+Use the provided **SBUX Demo-solution.xlsx** as a sample of the regression output and IF comparison. SBUX is the instructor’s sample and remains unavailable as a student company choice.
 
 ## 8. Interpret the Results
 
@@ -206,7 +178,7 @@ Provide concise written answers to the following questions:
 6. Based on the p-values, which predictors appear statistically significant?
 7. Did any results surprise you? Explain briefly.
 8. What is one important limitation of your data or regression model?
-9. Did you use the Analysis ToolPak or Microsoft Copilot?
+9. How does the IF comparison reflect the sign of the residual?
 
 Do not provide a Buy, Sell, or Hold recommendation.
 
@@ -224,7 +196,6 @@ The Excel workbook must contain:
 - Separate worksheets for predictor data
 - The final merged dataset
 - Regression Predicted Close, Residual, Actual Close, and IF Comparison columns
-- Separate 20-Day Forecast and Forecast Residual columns
 - Working `VLOOKUP` formulas
 - A stock-price line chart
 - Regression results
@@ -235,7 +206,7 @@ The Excel workbook must contain:
 
 ### Video Walkthrough (3–5 minutes)
 
-Teach a classmate how to follow your analysis. Show your company’s `STOCKHISTORY` formula, demonstrate a working exact-match VLOOKUP, and explain your chart and regression results. Show the IF comparison of actual and regression-predicted prices, then show the separate rolling 20-day forecast and forecast residual. Briefly explain what each model uses to make a prediction; you do not need to compare their residuals. Discuss one finding and one limitation using evidence from your workbook.
+Teach a classmate how to follow your analysis. Show your company’s `STOCKHISTORY` formula, demonstrate a working exact-match VLOOKUP, and explain your chart and regression results. Show the regression residual and the IF comparison, explaining how a positive, negative, or zero residual determines the comparison label. Discuss one finding and one limitation using evidence from your workbook.
 
 You may prepare a script, but don’t read it aloud. Use brief notes if helpful. Connect a few of your Form responses to the work you show. Don’t read the questions and answers one by one.
 
@@ -251,8 +222,7 @@ You may prepare a script, but don’t read it aloud. Use brief notes if helpful.
 | **Predictor Selection and Sources** | Includes three numeric predictors with dated histories, clearly named worksheets, recorded sources, and proxy labels when applicable. | Three predictors are present with minor explanation, date, or source gaps. | Predictors or supporting histories are incomplete or weakly documented. | Predictors or sources are missing. | 10 |
 | **VLOOKUP and Date Matching** | Working exact-match VLOOKUP formulas match all three predictors by date; unmatched dates are checked and handled without substituting zero. | Most formulas and matches work with minor errors. | Several formula or matching errors affect the merged data. | VLOOKUP matching is missing or unusable. | 10 |
 | **Chart Quality** | Stock-price line chart has readable formatting, a descriptive title, and labeled date and closing-price axes. | Chart is mostly correct with minor formatting or labeling issues. | Chart is incomplete or difficult to interpret. | Chart is missing. | 5 |
-| **Daily Forecast and Residual Comparison** | Uses the rolling 20-trading-day `FORECAST.LINEAR` method to produce daily forecasts and forecast residuals, compares actual with predicted closes by date, and correctly explains residual direction. | Forecast, comparison, and forecast residuals are present with minor errors or omissions. | Forecasting or comparison is incomplete, difficult to follow, or contains substantial errors. | Daily forecasts and actual-price comparison are missing. | 10 |
-| **Regression Analysis** | Regression uses the correct company close and three predictors, includes the required statistics, and uses a working `IF` formula to label actual closes as above, below, or equal to predicted closes without making an investment recommendation. | Regression and comparison labels are mostly correct with minor omissions. | Variable selection, output, or comparison formula has errors that reduce reliability. | Regression is missing or unusable. | 15 |
+| **Regression Analysis, Residuals, and IF Comparison** | Regression uses the correct company close and three predictors, includes complete output, calculates residuals as actual minus predicted, and uses a working `IF` formula to label actual closes as above, below, or equal to predicted closes without making an investment recommendation. | Regression output, residuals, and comparison labels are mostly correct with minor omissions. | Variable selection, residual calculations, output, or comparison formula has errors that reduce reliability. | Regression or the comparison is missing or unusable. | 25 |
 | **Interpretation and Limitations** | Accurately explains R-squared and p-values, identifies significant predictors, discusses a result, and states a meaningful limitation without giving an investment recommendation. | Interpretation is generally correct with minor gaps. | Explanations are limited or contain notable errors. | Interpretation is missing or substantially incorrect. | 10 |
 | **Video Demonstration** | Teaches and demonstrates stock data retrieval, date matching, and analysis; explains the daily predicted-versus-actual comparison and selected results using workbook evidence in 3–5 minutes. | Covers most required steps with minor omissions. | Mostly summarizes results or gives little guidance on how to repeat the process. | Missing or does not meaningfully demonstrate the analysis. | 10 |
 | **Professionalism and Submission Completeness** | Workbook, form, and video are complete, clearly labeled, reviewable, and include sources. | Submission is mostly complete with minor issues. | Several required elements or labels are missing. | Submission is substantially incomplete. | 5 |
