@@ -11,7 +11,7 @@ next_url: "/modules/08-hardware-and-software/"
 next_label: "08 Hardware and Software"
 ---
 
-# Module 07: Business Analytics
+# Module 8: Business Analytics
 
 ## 🌐 Overview
 
