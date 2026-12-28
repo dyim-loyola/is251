@@ -156,35 +156,31 @@ Submit the recording as an `.mp4` or `.webm` file.
 > **Form Submission Reminder**\
 > After submitting the Microsoft Form, select the checkbox to receive a confirmation email and make sure it arrives. You don’t need to submit the email; keep it as your record of submission. You may submit the Form more than once before the deadline. The latest submission received by the deadline will be used for grading.
 
-## Grading Rubric:## Grading Rubric: Excel Data Analysis & Visualization for Sales Campaigns (100 Points Total)
+## Grading Rubric — Excel Data Analysis and Visualization for Sales Campaigns (100 Points)
 
-### 🔹 Part 1: Technical Skills (50 Points)
+Score each criterion within its listed point value. Add the two part subtotals for a total out of 100.
 
-| **Criteria** | **Excellent (41–50)** | **Good (31–40)** | **Needs Improvement (21–30)** | **Not Met (0–20 pts)** |
-| --- | --- | --- | --- | --- |
-| **Accuracy of Calculations** | All formulas and functions are correct; no calculation errors. | Most formulas correct; minor calculation errors. | Multiple errors in formulas or data results. | Few or no correct calculations. |
-| **Use of Excel Features** | All required features (formulas, functions, graphs, pivot tables) used effectively and appropriately. | Most required features used; minor omissions or misuse. | Some features missing or used incorrectly. | Minimal or no use of required features. |
-| **Data Organization & Formatting** | Data is clearly structured, easy to navigate, and professionally formatted. | Data is generally organized with minor formatting issues. | Data is inconsistently organized or difficult to follow. | Data is disorganized and unclear. |
-| **Graph & Pivot Table Quality** | Graphs and pivot tables are clear, accurate, and visually effective. | Graphs and pivot tables mostly correct; minor errors in labeling or formatting. | Graphs or pivot tables incomplete or difficult to interpret. | Missing graphs or pivot tables. |
+### Part 1: Technical Skills (50 points)
 
-> Total (out of 25): \_\_\_\_ / 25
+| Criterion | Excellent | Good | Needs Improvement | Not Met | Points |
+| --- | --- | --- | --- | --- | ---: |
+| Accuracy of calculations | Formulas and functions correctly calculate required totals, largest and smallest values, averages, and sales ranks. | Results are mostly correct with minor errors. | Several formula or calculation errors affect results. | Calculations are mostly missing or incorrect. | 20 |
+| Use of Excel features | Uses formulas, functions, exact-match VLOOKUP, COUNTIF, a line graph, and a PivotTable as instructed. | Uses most required features with minor omissions or errors. | Several required features are missing or incorrectly used. | Little or no appropriate use of required Excel features. | 10 |
+| Data organization and formatting | Workbook and worksheets are clearly named, structured, readable, and formatted for review. | Generally organized with minor formatting or navigation issues. | Organization or formatting makes parts of the analysis difficult to follow. | Workbook is disorganized or difficult to review. | 10 |
+| Graph and PivotTable quality | Spring revenue graph and year-by-quarter PivotTable are accurate, readable, labeled, and include the requested data. | Both are present and mostly correct, with minor labeling or formatting issues. | One is incomplete, inaccurate, or difficult to interpret. | Graph or PivotTable is missing or unusable. | 10 |
+| **Part 1 subtotal** |  |  |  |  | **50** |
 
----
+### Part 2: Analysis and Video Demonstration (50 points)
 
-### 🔹 Part 2: Analysis & Video Demonstration (50 Points)
-
-| **Criteria** | **Excellent (41–50)** | **Good (31–40)** | **Needs Improvement (21–30)** | **Not Met (0–20 pts)** |
-| --- | --- | --- | --- | --- |
-| **Completeness of Answers** | All assignment questions answered thoroughly and accurately. | Most questions answered with minor omissions. | Some questions answered; several incomplete or inaccurate. | Few or no questions answered. |
-| **Depth of Analysis** | Provides clear, data-driven insights with strong evidence from Excel outputs. | Provides reasonable analysis with some supporting data. | Limited analysis; weak links between answers and data. | Little or no meaningful analysis provided. |
-| **Clarity & Organization** | Written responses are well-structured, concise, and professional. | Responses are mostly clear; some minor organizational issues. | Responses lack clarity or logical flow. | Responses are unclear, disorganized, or hard to follow. |
-| **Use of Data References** | Frequently references specific data points, charts, or tables to justify conclusions. | References data occasionally but not consistently. | Rarely references data; conclusions mostly unsupported. | No references to data in conclusions. |
-
-| **Video Demonstration** | Clearly teaches and demonstrates the required workbook steps, explains a supported sales insight, and connects selected written responses to evidence on screen. | Demonstrates and explains most required steps, with minor gaps. | Mostly reports results; steps or evidence are difficult to follow. | Missing or does not meaningfully demonstrate the workbook. |
-
-> Total (out of 25): \_\_\_\_ / 25
-
----
+| Criterion | Excellent | Good | Needs Improvement | Not Met | Points |
+| --- | --- | --- | --- | --- | ---: |
+| Completeness of answers | Answers every assignment question accurately and completely. | Answers most questions with minor omissions. | Several answers are incomplete or inaccurate. | Most answers are missing. | 15 |
+| Depth of analysis | Draws clear conclusions from sales trends, rankings, gross profit, and seasonal variation, supported by workbook evidence. | Provides reasonable conclusions with some evidence. | Analysis is limited or weakly connected to results. | Little or no meaningful analysis. | 15 |
+| Clarity and organization | Written responses are concise, professional, and easy to follow. | Mostly clear with minor organization issues. | Responses are difficult to follow or inconsistently organized. | Responses are unclear or disorganized. | 5 |
+| Use of data references | Uses specific figures, graph features, or PivotTable results to support conclusions. | Includes some relevant references but misses several opportunities. | References are vague or rarely support conclusions. | Conclusions have no data support. | 5 |
+| Video demonstration | Clearly teaches and demonstrates the required workbook steps, explains a supported sales insight, and connects selected written responses to evidence on screen within 3–5 minutes. | Demonstrates and explains most required steps, with minor gaps. | Mostly reports results; steps or evidence are difficult to follow. | Missing or does not meaningfully demonstrate the workbook. | 10 |
+| **Part 2 subtotal** |  |  |  |  | **50** |
+| **Total** |  |  |  |  | **100** |
 
 ## ✅ Grading Notes
 
