@@ -87,21 +87,11 @@ Do not represent the relationship using only plain text. You must use Airtable�
 
 ## 🎥 Video Demonstration
 
-Create a **3–5 minute screen-recorded video** demonstrating your Airtable database.
+### Video Walkthrough (3–5 minutes)
 
-In your video:
+Teach a classmate how to follow your database structure. Introduce the purpose of your base, show your tables and primary fields, and demonstrate a linked record working between tables. Explain why you connected the information in separate tables.
 
-- Explain the purpose of your database
-- Show your two or more tables
-- Explain what a table, field, and record represent
-- Identify the primary field in each table
-- Show the real data you added
-- Demonstrate how the linked-record field connects the tables
-- Open linked records to show that the relationship works
-- Explain why separating the information into related tables is useful
-- Describe how you customized the base or built it independently
-
-Submit the recording as an `.mp4` or `.webm` file, following the same submission process used for Video Reflections.
+You may prepare a script, but don’t read it aloud. Use brief notes if helpful. Connect a few of your Form responses to what you show. Don’t read the questions and answers one by one.
 
 ## 📦 Submission Requirements
 
@@ -120,6 +110,9 @@ Before submitting:
 
 The instructor must be able to open and assess your work without requesting additional access.
 
+> **Form Submission Reminder**\
+> After submitting the Microsoft Form, select the checkbox to receive a confirmation email and make sure it arrives. You don’t need to submit the email; keep it as your record of submission. You may submit the Form more than once before the deadline. The latest submission received by the deadline will be used for grading.
+
 ## 📊 Grading Rubric
 
 | Component | Assessment | Points |
@@ -127,7 +120,7 @@ The instructor must be able to open and assess your work without requesting addi
 | Database structure | At least two clearly named tables with appropriate fields | 20 |
 | Linked-record relationship | Tables are correctly connected and the relationship works | 25 |
 | Original data and customization | Meaningful real data and clear evidence of independent work | 20 |
-| Video demonstration | Clearly explains database basics and demonstrates the Airtable base in 3–5 minutes | 25 |
+| Video demonstration | Clearly teaches the database structure and demonstrates how to create or verify the linked-record relationship. | Shows and explains the tables and working relationship, with minor gaps. | Shows the finished base but gives little guidance on its structure or relationship. | Missing or does not demonstrate the base and linked records. | 25 |
 | Submission and access | Correct video format and a working shareable Airtable link | 10 |
 | **Total** |  | **100** |
 
