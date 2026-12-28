@@ -11,7 +11,7 @@ next_url: "/modules/06-social-computing/"
 next_label: "06 Social Computing"
 ---
 
-# Module 05: Managing Customers and Supply Chains
+# Module 6: Managing Customers and Supply Chain
 
 ## 🔍 Module Overview
 
