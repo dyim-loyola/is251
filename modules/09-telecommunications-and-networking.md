@@ -11,7 +11,7 @@ next_url: "/modules/10-cloud-computing/"
 next_label: "10 Cloud Computing"
 ---
 
-# Module 09: Telecommunications & Networking
+# Module 10: Telecommunications and Networks
 
 ## 🌐 Overview
 
