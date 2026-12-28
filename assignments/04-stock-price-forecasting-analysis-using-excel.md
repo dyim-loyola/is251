@@ -34,39 +34,21 @@ By completing this assignment, you will learn how to:
 - Evaluate the limitations of a statistical model.
 - Communicate your process and findings in a short video.
 
-## 1. Choose a Company
+## 1. Choose a Unique Company
 
-Select one publicly traded company from one of these indices:
+Select one publicly traded company from the Dow Jones Industrial Average, NASDAQ-100, or S&P 500. Your company must be different from every classmate’s choice. **SBUX is reserved for the instructor and is not available.** Confirm with the instructor that your ticker is available before collecting data.
 
-- Dow Jones Industrial Average
-- NASDAQ-100
-- S&P 500
+## 2. Retrieve Daily Stock Data in Excel
 
-Include a brief company background:
+Use Excel’s `STOCKHISTORY` function to retrieve about two years of daily dates and closing prices. For example, this formula retrieves Microsoft data:
 
-- Company name and stock symbol
-- Industry
-- Primary products or services
-- Reason you selected the company
+```excel
+=STOCKHISTORY("XNAS:MSFT",EDATE(TODAY(),-24),TODAY(),0,1,0,1)
+```
 
-## 2. Collect Stock Data from Yahoo Finance
+Replace `XNAS:MSFT` with your selected company’s exchange and ticker. The results include Date and Close columns and spill into nearby cells, so leave room below and to the right of the formula. Name the worksheet clearly, such as **Stock Data**. Confirm that the results contain at least 500 daily records, valid dates, and numeric closing prices.
 
-1. Visit [Yahoo Finance](https://finance.yahoo.com/) and search for your company.
-2. Open **Historical Data**.
-3. Select **daily data** covering the most recent two years, ending in the current month.
-4. Copy and paste the historical data into a new Excel worksheet.
-
-Direct downloading may require a paid Yahoo Finance plan, so you may copy the displayed historical data and paste it into Excel.
-
-Your dataset must contain:
-
-- Approximately two years of daily trading data
-- At least **500 stock-price records**
-- Only the **Date** and **Close** columns
-
-Delete Open, High, Low, Adjusted Close, Volume, and all other unnecessary columns.
-
-Rename the Close column so that it clearly identifies the company—for example, `AAPL Close`.
+`STOCKHISTORY` requires an eligible Microsoft 365 subscription. If the function is unavailable in your Excel, contact the instructor before using another data collection method. See [Microsoft’s STOCKHISTORY documentation](https://support.microsoft.com/en-us/excel/functions/stockhistory-function?utm_source=chatgpt.com).
 
 ## 3. Clean and Organize the Stock Data
 
@@ -86,26 +68,28 @@ Before continuing, confirm that:
 - No headings or notes appear between data rows.
 - The worksheet contains at least 500 stock-price records.
 
-## 4. Choose Three Predictor Variables
+## 4. Retrieve Predictor Data
 
-Select at least three variables that might be associated with the company’s closing stock price.
+Choose three numeric predictors that may be associated with your company’s closing price. Retrieve each predictor’s dated history using `STOCKHISTORY`. Put each predictor on its own clearly named worksheet, retain the dates and values, and record the source.
 
-Possible predictors include:
+If you use a broad-market predictor and Excel cannot retrieve the index’s historical data, you may use one of these tracking ETFs as a proxy. Label the ETF as a proxy; its prices are not the index values.
 
-- A market index such as the S&P 500 or NASDAQ
-- A competitor’s stock price
-- Interest rates
-- Oil, gold, or another relevant commodity price
-- A currency exchange rate
-- Another measurable economic or industry variable
+**SPY — S&P 500 tracking ETF:**
+```excel
+=STOCKHISTORY("ARCX:SPY",$A$1,$A$2,0,1,0,1)
+```
 
-Each predictor must contain:
+**QQQ — Nasdaq-100 tracking ETF:**
+```excel
+=STOCKHISTORY("XNAS:QQQ",$A$1,$A$2,0,1,0,1)
+```
 
-- A Date column
-- A numeric value column
-- Data covering approximately the same two-year period
+**DIA — Dow Jones Industrial Average tracking ETF:**
+```excel
+=STOCKHISTORY("ARCX:DIA",$A$1,$A$2,0,1,0,1)
+```
 
-Place each predictor dataset on a separate worksheet and provide its source.
+Enter the start date in A1 and the end date in A2 on each worksheet. Each formula returns the dates and closing prices.
 
 ## 5. Merge the Predictor Data Using VLOOKUP
 
@@ -179,6 +163,24 @@ Open the completed table in Excel 365 and select Copilot. Replace the bracketed 
 
 Review Copilot’s response and confirm that it used the correct dependent and independent variables. Place or copy the results into a worksheet named `Regression Results`.
 
+## Create Daily Predictions and Compare Them with Actual Prices
+
+Create columns for **Actual Close**, **Predicted Close**, and **Residual**. Use a rolling 20-trading-day linear trend to predict each day’s closing price from earlier dates and prices. If dates are in column A and actual closing prices are in column B, enter this formula in C22 and fill down:
+
+```excel
+=FORECAST.LINEAR(A22,$B$2:B21,$A$2:A21)
+```
+
+In D22, calculate the residual, then fill down:
+
+```excel
+=B22-C22
+```
+
+Compare the predicted and actual closing prices by date. A positive residual means the actual close was higher than predicted; a negative residual means it was lower. This time-trend forecast is separate from the multiple regression that uses your three predictors.
+
+Use the provided **SBUX Demo-solution.xlsx** as a sample of daily actual, predicted, and residual columns. SBUX is the instructor’s sample and remains unavailable as a student company choice.
+
 ## 8. Interpret the Results
 
 Provide concise written answers to the following questions:
@@ -216,21 +218,16 @@ The Excel workbook must contain:
 
 ## 🎥 Video Demonstration
 
-In your video:
+### Video Walkthrough (3–5 minutes)
 
-1. Introduce your selected company and predictors.
-2. Show the stock data copied from Yahoo Finance.
-3. Confirm that you retained only Date and Close.
-4. Show at least one working `VLOOKUP` formula.
-5. Explain how the formula matches records by Date.
-6. Show your chart and regression results.
-7. State whether you used the Analysis ToolPak or Copilot.
-8. Explain R-squared and at least one p-value in your own words.
-9. Identify one limitation of your analysis.
+Teach a classmate how to follow your analysis. Show your company’s `STOCKHISTORY` formula, demonstrate a working exact-match VLOOKUP, and explain your chart and regression results. Show how you compared daily predicted and actual closing prices, then explain one finding and one limitation using evidence from your workbook.
 
-Your video should demonstrate your own workbook and your understanding of the process—not simply read the assignment instructions.
+You may prepare a script, but don’t read it aloud. Use brief notes if helpful. Connect a few of your Form responses to the work you show. Don’t read the questions and answers one by one.
 
-## ✅ Grading Rubric — 100 Points
+> **Form Submission Reminder**\
+> After submitting the Microsoft Form, select the checkbox to receive a confirmation email and make sure it arrives. You don’t need to submit the email; keep it as your record of submission. You may submit the Form more than once before the deadline. The latest submission received by the deadline will be used for grading.
+
+## ✅ Grading Rubric## ✅ Grading Rubric — 100 Points
 
 | Criterion | Excellent | Good | Needs Improvement | Not Met | Points |
 |---|---|---|---|---|---:|
