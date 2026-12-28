@@ -11,7 +11,7 @@ next_url: "/modules/05-managing-customers-and-supply-chains/"
 next_label: "05 Managing Customers and Supply Chains"
 ---
 
-# Module 04: Enterprise Systems for Planning Resources
+# Module 5: Enterprise IS
 
 ## 📋 Module Overview
 
