@@ -11,7 +11,7 @@ next_url: "/modules/09-telecommunications-and-networking/"
 next_label: "09 Telecommunications & Networking"
 ---
 
-# Module 08: Hardware and Software
+# Module 9: Hardware and Software
 
 ## 🌐 Overview
 
