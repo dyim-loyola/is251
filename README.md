@@ -1,6 +1,6 @@
 # IS251 — Fall 2026
 
-This repository is a one-way, content-only mirror of the instantiated Fall 2026 IS251 ChatGPT Site. The ChatGPT Site remains the authoritative source.
+This repository is the authoritative source for student-facing IS251 Fall 2026 content. Make content changes in GitHub first, then synchronize the published Site from this repository. The Site is a presentation of the content; it is not the source of truth.
 
 Mirrored content includes the course overview, current schedule and calendar exceptions, syllabus, 14 modules (numbered 00–13), 9 assignments, student-facing text, links, and a responsive GitHub Pages presentation. ChatGPT Sites administration and other dynamic functionality are intentionally excluded.
 
@@ -13,8 +13,7 @@ Mirrored content includes the course overview, current schedule and calendar exc
 - `_layouts/`, `_includes/`, and `assets/css/` — Pages presentation
 - `_config.yml` — project Pages configuration
 
-## Source snapshot
+## Source of truth
 
-- Source site: `fall-2026-is251`
-- Source revision: Sites version 22 / source commit `c152bd8`
-- Mirrored on: 2026-09-05
+- Source repository: `dyim-loyola/is251` (`main`)
+- Update student-facing content in this repository before publishing or synchronizing it to a Site.
