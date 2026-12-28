@@ -107,11 +107,11 @@ Your mission: **Evaluate changes in sales over time** using Excel.
 ### 3️⃣ Generate Sales Rank
 
 - 🔍 Use **VLOOKUP** to assign Men’s & Women’s **Average Sales Rank**.
-- Ranking scale:
-  - 0–100 → Low
-  - 100–150 → Normal
-  - 150–250 → High
-  - 250 → Exceptional
+- Use an **approximate-match VLOOKUP** with a sorted lower-bound lookup table:
+  - 0 to less than 100 → Low
+  - 100 to less than 150 → Normal
+  - 150 to less than 250 → High
+  - 250 or higher → Exceptional
 
 📋 **Questions:**
 
@@ -165,7 +165,7 @@ Score each criterion within its listed point value. Add the two part subtotals f
 | Criterion | Excellent | Good | Needs Improvement | Not Met | Points |
 | --- | --- | --- | --- | --- | ---: |
 | Accuracy of calculations | Formulas and functions correctly calculate required totals, largest and smallest values, averages, and sales ranks. | Results are mostly correct with minor errors. | Several formula or calculation errors affect results. | Calculations are mostly missing or incorrect. | 20 |
-| Use of Excel features | Uses formulas, functions, exact-match VLOOKUP, COUNTIF, a line graph, and a PivotTable as instructed. | Uses most required features with minor omissions or errors. | Several required features are missing or incorrectly used. | Little or no appropriate use of required Excel features. | 10 |
+| Use of Excel features | Uses formulas, functions, appropriately matched VLOOKUP, COUNTIF, a line graph, and a PivotTable as instructed. | Uses most required features with minor omissions or errors. | Several required features are missing or incorrectly used. | Little or no appropriate use of required Excel features. | 10 |
 | Data organization and formatting | Workbook and worksheets are clearly named, structured, readable, and formatted for review. | Generally organized with minor formatting or navigation issues. | Organization or formatting makes parts of the analysis difficult to follow. | Workbook is disorganized or difficult to review. | 10 |
 | Graph and PivotTable quality | Spring revenue graph and year-by-quarter PivotTable are accurate, readable, labeled, and include the requested data. | Both are present and mostly correct, with minor labeling or formatting issues. | One is incomplete, inaccurate, or difficult to interpret. | Graph or PivotTable is missing or unusable. | 10 |
 | **Part 1 subtotal** |  |  |  |  | **50** |
