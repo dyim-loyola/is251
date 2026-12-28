@@ -11,7 +11,7 @@ next_url: "/modules/04-enterprise-systems-for-planning-resources/"
 next_label: "04 Enterprise Systems for Planning Resources"
 ---
 
-# Module 03: Data and Knowledge Management
+# Module 4: Data and Knowledge Management
 
 ## 📋 Module Overview
 
@@ -46,7 +46,7 @@ By the end of this session, you will be able to:
 - **Read Textbook Chapter 5 - Data and Knowledge Management**: Focuses on data management, database approaches, database management systems, data warehousing, and knowledge management.
 - [**DIKW Pyramid Explained (3:00)**](https://youtu.be/u9DoQ9gY4z4?si=XPoPlUs65D5eb2ad)
 - [**Tacit vs. Explicit Knowledge (2:41)**](https://youtu.be/kAEhyXolkEE?si=IFnPPomQqYMXcJWy)
-- [**Excel Tutorial for Data Management (Video)**](https://www.linkedin.com/learning/excel-essential-training-microsoft-365-33921712): Watch this tutorial and complete the accompanying exercises to practice essential Excel skills for data organization and analysis.
+- [**Excel Tutorial for Data Management (Video)**](https://www.linkedin.com/learning/excel-essential-training-microsoft-365-33921712): Watch this tutorial and complete the accompanying exercises to practice essential Excel skills for data organization and analysis. Loyola students have access to LinkedIn Learning Premium through the university. Sign in using your Loyola account to access the course.
 
 ---
 
