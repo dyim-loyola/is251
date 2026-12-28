@@ -11,7 +11,7 @@ next_url: "/modules/11-artificial-intelligence-ai/"
 next_label: "11 Artificial Intelligence AI"
 ---
 
-# Module 10: Cloud Computing
+# Module 11: Cloud Computing
 
 ## ☁️ Overview
 
