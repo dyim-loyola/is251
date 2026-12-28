@@ -117,11 +117,11 @@ The instructor must be able to open and assess your work without requesting addi
 
 | Component | Assessment | Points |
 | --- | --- | ---: |
-| Database structure | At least two clearly named tables with appropriate fields | 20 |
-| Linked-record relationship | Tables are correctly connected and the relationship works | 25 |
-| Original data and customization | Meaningful real data and clear evidence of independent work | 20 |
-| Video demonstration | Clearly teaches the database structure and demonstrates how to create or verify the linked-record relationship. | Shows and explains the tables and working relationship, with minor gaps. | Shows the finished base but gives little guidance on its structure or relationship. | Missing or does not demonstrate the base and linked records. | 25 |
-| Submission and access | Correct video format and a working shareable Airtable link | 10 |
+| Database structure | At least two clearly named tables with appropriate fields and primary fields. | 20 |
+| Linked-record relationship | A working Airtable **Link to another record** field connects the tables; the relationship is demonstrated or verified. | 25 |
+| Original data and customization | Uses meaningful data for the student’s chosen idea and shows independent customization or setup. | 20 |
+| Video demonstration | In 3–5 minutes, teaches the purpose and structure of the base, identifies tables and primary fields, demonstrates the linked record, explains why the data is split across tables, and connects selected Form responses to the demonstration. | 25 |
+| Submission and access | Submits the video, response form, and shareable Airtable link; sharing lets the instructor review the base without requesting access. | 10 |
 | **Total** |  | **100** |
 
 ## ✅ Before You Submit
